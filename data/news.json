@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07T18:23:55.443Z",
+ "updated": "2026-12-08T00:38:54.663Z",
  "items": [
+  {
+   "cat": "media",
+   "source": "Vancouver Sun",
+   "title": "Ottawa announces $3 billion for Massey Tunnel replacement, while North Coast tanker ban remains in place",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVks3Sk1jWGNERjd0VEt3bFd4RTlWbTkwNFp6THlVVjJvelRnSEZSbVo1QlFFXzl4aDNGd3lpdG04VHVZSnM2MmVBUnVfNDRXU1pXSnptZHd4c0FsdUE2S2hSVXBhUTgzVm03Um5HVlBFVHJuM0tOZ3pXSmNaTjRYLW9TaENpeWNNQTdxWm1VekQxUm1NU2tFUWxFc2hKTVRWMC1xWWdReFJET1ZpYVhhRmp1ZTBQOWpDR1FaVlhDcl9NSVBiaW5xMm9KNUsxWW9QcWEyemdiTzRSLTNJZnpOdHdqS2VJUlU0b3RMOHhyU1Q?oc=5",
+   "date": "2026-11-17",
+   "img": "https://beta.vancouversun.com/wp-content/uploads/sites/2/2026/07/premier-david-eby-meets-prime-minister-mark-carney-in-vancouver_303357766.jpg"
+  },
   {
    "cat": "campaign",
    "source": "Strong Coast",
@@ -125,13 +133,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnlXZE8yLXkwUmRRLUE5OUZ5TUhWc1FyM2pxTGszQmZBZXBHbjVoRnBtOEI5bWlKMzlURWU4clNNVXY1NzN5MkVPSERlR0lTX0FJcTBGZTlUVmx6MWZ1NHh3ZkxOSnNxUHFMZzlZSERvOUc5TWF1VnpabE5nazVkNEhqNGIzeXRJQ3NEZER2Tmx0T0hBX21EcEVyNFhHd0pIWmZ4bW93?oc=5",
    "date": "2026-07-02",
    "img": "https://static.independent.co.uk/2026/07/02/19/Canada_Carney_56498.jpg?width=1200&height=800&crop=1200:800"
-  },
-  {
-   "cat": "media",
-   "source": "AP News",
-   "title": "Canada advances Alberta pipeline to Pacific Coast to expand oil exports beyond the US",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXZHUGpMQ2FTRDhycnBEbWNWc1Zic0NKeWQ5Um5QUWEzR2lBckZZWjhOdV9pc3FaNno3elFXS2kzQzBGTHJLc2lUNDlmbDI4LVhqdVJVUGZBWWFtTGRjNUZVYXhOZkgyOTN5V09DeDFyV3ZHeC1McVFpemVhM0VXVnN3cWVqbDd2d0ZWZTdOM21aUEVvOXUxcllfYUlCSHQ0V3prTV93?oc=5",
-   "date": "2026-07-02"
   },
   {
    "cat": "media",
