@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:36:16.567Z",
+ "updated": "2026-12-15T12:31:57.617Z",
  "items": [
   {
    "cat": "media",
@@ -97,6 +97,14 @@
    "img": "https://i.cbc.ca/ais/1.7305729,1724728666000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C345%2C3300%2C1856%29%3BResize%3D620"
   },
   {
+   "cat": "media",
+   "source": "Global News",
+   "title": "Poilievre asks Carney to repeal B.C.’s oil tanker ban",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByYlVjcElRWHhiMFhIb0N3aURuMkRreVFkSV9iWlZzeHA0aW41ZzlLeWEyMFlxX3lrNV9yN050ZmFpdjFESDVHRXl5OFFHLUVPWXhKMVFHc1c2STBnMTA0MERfbVFGVmZRREhzMm53?oc=5",
+   "date": "2026-10-26",
+   "img": "https://globalnews.ca/wp-content/uploads/2026/10/Poilievre-oil-tanker-ban.jpg?quality=65&strip=all&w=720&h=379&crop=1"
+  },
+  {
    "cat": "campaign",
    "source": "Strong Coast",
    "title": "Learning the Cork Line",
@@ -123,8 +131,7 @@
    "source": "Parks Canada",
    "title": "Central Coast of BC: Mia-yaltwa Ha’lidzogm hoon National Marine Conservation Area Reserve and Indigenous Protected and Conserved Area",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZFJ3NHQ3XzN1WE9mX3NNbWhZODQ0WjFMVWhyZlVLdHdCdERkQkNNMFVER1N6Z2NzNGdpaVZmajRDUXRmSUpSNVRVcXluc1hYdXBzVEw3ZW4xODFZTEhuaERjdmVKNHN5YUFNMDhSZG10ZG1wNjJZSVJnak96dw?oc=5",
-   "date": "2026-09-16",
-   "img": "https://pcweb2.azureedge.net/-/media/amnc-nmca/bc/central-coast/no-pc-rights--for-use-on-this-page-only/calvert-island-markus-thompson-thalassia-no-rights-1200-630.jpg?modified=20240119200838"
+   "date": "2026-09-16"
   },
   {
    "cat": "media",
