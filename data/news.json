@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:27:06.817Z",
+ "updated": "2026-12-18T12:23:54.837Z",
  "items": [
   {
    "cat": "media",
@@ -113,14 +113,6 @@
    "img": "https://jetpack.com/redirect/?source=sigenerate&#038;query=t%3DeyJpbWciOiJodHRwczpcL1wvY2FsZ2FyeWpvdXJuYWwuY2FcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzEwXC81MDE0MmRiMi1lMzMxLTQwYzQtYjRiNi0wNjc3M2QwZWViMTktMTAyNHg2ODMuanBlZyIsInR4dCI6IkZlZGVyYWwgQ29uc2VydmF0aXZlcyBwaXRjaCBiaWxsIHRoYXQgd291bGQgZW5kIEIuQy4mIzgyMTc7cyB0YW5rZXIgYmFuIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjE4MzI4OTMzN30.yTanh1nenB4D4F3sClB0xtoDy_ejV4I8NsP3eob_bcwMQ"
   },
   {
-   "cat": "media",
-   "source": "Global News",
-   "title": "Poilievre asks Carney to repeal B.C.’s oil tanker ban",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByYlVjcElRWHhiMFhIb0N3aURuMkRreVFkSV9iWlZzeHA0aW41ZzlLeWEyMFlxX3lrNV9yN050ZmFpdjFESDVHRXl5OFFHLUVPWXhKMVFHc1c2STBnMTA0MERfbVFGVmZRREhzMm53?oc=5",
-   "date": "2026-10-26",
-   "img": "https://globalnews.ca/wp-content/uploads/2026/10/Poilievre-oil-tanker-ban.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
    "cat": "campaign",
    "source": "Strong Coast",
    "title": "Learning the Cork Line",
@@ -165,6 +157,14 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNdUdWNjdzdmhhckN3UmpLWmFyV2NocXdUSVFhRnBiZ2NaU1g2SklaZ0x5NDBPNUhMZFJ5cWZrZG83V0d5NV9NamdVUWdXdEswRjV3bVFIc1BoaWFkR3U5MA?oc=5",
    "date": "2026-07-29",
    "img": "https://news.gov.bc.ca/Content/Images/Gov/default-og-image-new.jpg"
+  },
+  {
+   "cat": "media",
+   "source": "CHEK News",
+   "title": "Eby reaffirms north coast tanker ban as pipeline debate continues",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdnVNNlIzd29hNkJLcFhyRjNWcFJxdkJhTGZBMHZGdzBIaFp6bU9CdnhDT0ZpR3Vsb1pVRFBQWkhweGs2ck04VTdxUjI2Tmhad2RqQm1qZ042MHpvU1BVby1WdElpT09QRHpiM1dVTm9ZYU41Q0NHeGZWQkdBWE9EV2NpZm94bVE3TkxEbnh6bTFCYWpIcE03bmln?oc=5",
+   "date": "2026-07-29",
+   "img": "https://cheknews.ca/wp-content/uploads/2026/07/Screenshot-2026-07-29-at-5.30.27-PM-scaled-e1785371571702.png"
   },
   {
    "cat": "media",
