@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:28:56.848Z",
+ "updated": "2026-12-23T12:25:05.034Z",
  "items": [
   {
    "cat": "campaign",
@@ -21,7 +21,8 @@
    "source": "Vancouver Sun",
    "title": "Ottawa announces $3 billion for Massey Tunnel replacement, while North Coast tanker ban remains in place",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVks3Sk1jWGNERjd0VEt3bFd4RTlWbTkwNFp6THlVVjJvelRnSEZSbVo1QlFFXzl4aDNGd3lpdG04VHVZSnM2MmVBUnVfNDRXU1pXSnptZHd4c0FsdUE2S2hSVXBhUTgzVm03Um5HVlBFVHJuM0tOZ3pXSmNaTjRYLW9TaENpeWNNQTdxWm1VekQxUm1NU2tFUWxFc2hKTVRWMC1xWWdReFJET1ZpYVhhRmp1ZTBQOWpDR1FaVlhDcl9NSVBiaW5xMm9KNUsxWW9QcWEyemdiTzRSLTNJZnpOdHdqS2VJUlU0b3RMOHhyU1Q?oc=5",
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "img": "https://vancouversun.com/wp-content/uploads/sites/2/2026/07/premier-david-eby-meets-prime-minister-mark-carney-in-vancouver_303357766.jpg"
   },
   {
    "cat": "campaign",
@@ -144,7 +145,7 @@
   },
   {
    "cat": "media",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "title": "Oil Firm Pitches Exemption to Canada’s Contentious BC Tanker Ban",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ01Tb0xHWGpRdEU3TFpfbGVibjdWS2MzZzNDWmJQTV85N0VaampxT0ROMVB0ZERGVE53SW5qLWM5aHpuUkRoT1FTUTMzUmtVLW9nc1UxUUNuYTUwZU5uVzBtbE5wSXM0dDdRaXB1OHdoN0ppbzhvNHA0azZDTGtsd0ZOVVYtN09kOWRJTVlLMjV6a2U3QVhSQ1VkNEhkNl9DbHc3R1hXekZtNjQ3WlJNNUlaUEdZZw?oc=5",
    "date": "2026-10-22"
@@ -170,8 +171,7 @@
    "source": "Parks Canada",
    "title": "Central Coast of BC: Mia-yaltwa Ha’lidzogm hoon National Marine Conservation Area Reserve and Indigenous Protected and Conserved Area",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZFJ3NHQ3XzN1WE9mX3NNbWhZODQ0WjFMVWhyZlVLdHdCdERkQkNNMFVER1N6Z2NzNGdpaVZmajRDUXRmSUpSNVRVcXluc1hYdXBzVEw3ZW4xODFZTEhuaERjdmVKNHN5YUFNMDhSZG10ZG1wNjJZSVJnak96dw?oc=5",
-   "date": "2026-09-16",
-   "img": "https://pcweb2.azureedge.net/-/media/amnc-nmca/bc/central-coast/no-pc-rights--for-use-on-this-page-only/calvert-island-markus-thompson-thalassia-no-rights-1200-630.jpg?modified=20240119200838"
+   "date": "2026-09-16"
   },
   {
    "cat": "media",
