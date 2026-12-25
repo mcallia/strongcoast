@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:21:43.599Z",
+ "updated": "2026-12-25T00:36:41.596Z",
  "items": [
   {
    "cat": "campaign",
@@ -91,11 +91,19 @@
   },
   {
    "cat": "media",
-   "source": "CP24",
+   "source": "CTV News",
    "title": "B.C.’s incoming premier doesn’t support tanker ban reversal pitched by Poilievre",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzk3bHNSaGtjcXNRVGFxM3A5cXRhWGl6RVpsV2NlRjlOeHhGOTRkSkhkSXJTRllzLUljemV3bVpfZUg3UXJZdUQ5cnk2SmZCNlhrcmxzMVNvUlctc3ZDTTNqM3ozS3hoVm5BUkpfX0xyX24tZWJkWGJ5SFVSWk5pYW1RTzlPYWVLRlF2S1ZjcUN4bmtJcy1VVzJEN0V4NWhkVnhwV2ptNDNjemJod29HQ3NGSVBsZWJuQUdMSG1n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0JfSk9qenVYTkNpbW5ibFdNYjhJY0JtZVpjaTg0czB6aEVIV0RucGpSVzlyb2hsb1BTZmo2YnNIMG1NeVBjSFhJUHR0VWxCMDh5elpRYkZhRko5dnl6MVhIQV9CUXEtOXNmeWVnREhoX2NYNnhqdzJ4OWFwbWhJOG15YTVwaHJOd1JQUUtOWm1FalFDRUdqNFJvaXJRNnQ4azVPdWZUdlVfUmNDQUJwRlIxdXdIalpJQnc?oc=5",
    "date": "2026-10-27",
-   "img": "https://www.cp24.com/resizer/v2/HXXJQM73W6HNO2BTJ3EGVNTFCI.jpg?smart=true&auth=14392973351c06982f2adccf5d1d85e967b97c7e4d5ca0950d634bc3bc2c9752&width=1200&height=630"
+   "img": "https://www.ctvnews.ca/resizer/v2/HXXJQM73W6HNO2BTJ3EGVNTFCI.jpg?smart=true&auth=14392973351c06982f2adccf5d1d85e967b97c7e4d5ca0950d634bc3bc2c9752&width=1200&height=630"
+  },
+  {
+   "cat": "media",
+   "source": "BNN Bloomberg",
+   "title": "B.C.’s incoming premier doesn’t support tanker ban reversal pitched by Poilievre",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxORWdjeXJvNjE0VlpXUjNlQVVFX2ozTmZiOEVHZ3o2Z3FQVGJSY1owWHUtUE1Pa0RYM1BKb1B2MEprcWxlT2c5aGtxVXhtYURjOVVyeTJUcXVlVmFRaWtqcEV2RlZYZHp6M3Q3ZXZhSEtSbmdlUnJlU0VEQ3FZS08waG54WlFXdU9OU0l1VndjWDZZU1RYSEZUSWV5M3pDZC1aYW9LTTRPWlc4eHpvMmdnRzFnOVNDUmktcXVpN2kzd3A0Y20zSmNwWnotRG9lZWY5QllEd1o2S092UEpvRk00R3NMOTZKTklCWTZ4eUFGb19tTy1KVXRORThtVGRONWpQMXFyTDlRaTJOUTZYRW5lUVdBdkJURXNhcXVTRE5hT0xTTlYzbWMwd0Z1Rmh3ZVdDd09XZHI5QVR0M196T21pSUlqdTJMS0J2b0NwVEhMU2VJMHd6Nm1VcFRrZGRkRHhnU3NwMnJDTWtSQW4zUEE?oc=5",
+   "date": "2026-10-27",
+   "img": "https://www.bnnbloomberg.ca/resizer/v2/HXXJQM73W6HNO2BTJ3EGVNTFCI.jpg?smart=true&auth=14392973351c06982f2adccf5d1d85e967b97c7e4d5ca0950d634bc3bc2c9752&width=1200&height=630"
   },
   {
    "cat": "campaign",
@@ -122,11 +130,10 @@
   },
   {
    "cat": "media",
-   "source": "CTV News",
-   "title": "Federal Conservatives pitch bill that would end B.C.'s tanker ban",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMk15cG96c1EyQmkyMjVOZDFiVDhCdVVvWVFzb09Jd3ZJeTQybEo4X2YwekM4X0xFSkZUY1VwaF80NndIWk45ek9aeUhxR1pLa3NmdU10cGMxX19IcDRlOXZsMjdMR3haSzQ4eVZYTzJsVDlrS3BIaWNkYmRHYUVIOUJMR2RIVkY5U1Q0Q3Voa3NaZ1dXZ0dpQmMxakFBamZ3bnNkamFn?oc=5",
-   "date": "2026-10-26",
-   "img": "https://www.ctvnews.ca/resizer/v2/K2RR32ATTCO75BE6DLRZKTIXO4.jpg?smart=true&auth=eb7aa405f5cccec75c37bc595174530220b8878e86a85fd15925aa3d1c3e5022&width=1200&height=630"
+   "source": "EnergyNow",
+   "title": "THE PITCH: Oil Firm Strathcona Resources Pitches Exemption to Canada’s Thorny BC Tanker Ban - Robert Tuttle",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnV3ODVXRlN5S19fbXBVemhuaXJXNThVZkNmalhHZklGenRwWXNPWk05aDg5d0xHUlhrWVNpRFN5MWdScE5zLUMyYWZYVF8wLWNPQUhzRGxSbzhqRkZUQkw0V1I5NXJpaGUyNVhwaVZ4NVVPYkhwMmRfWlpvY1VNcVBzOGFISnpGNUs1emhSZDhmSldGWjNtVHBWb3JHRi1tcWdYSUVNc2ljVHprdVgydklsb1NnWTN2aXNvcm9HSUtxZzJDcGpSZ2NPVmgwQQ?oc=5",
+   "date": "2026-10-24"
   },
   {
    "cat": "campaign",
